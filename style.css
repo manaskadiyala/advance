@@ -1,0 +1,44 @@
+body {
+font-family: 'arial', sans-serif;
+background-color: #0D117;
+colour: #C9D1D;
+}
+
+h1 {
+colour: #58a6ff
+}
+
+/* ATTRIBUTE SELECTOR */
+a{
+colour: #8b949e
+text-decoration:none;
+}
+
+a:hover {
+colour: #1f6feb
+}
+
+/*child selector */
+ul > li {
+font-weight:bold
+}
+
+/*sibling selector */
+h1 + p {
+background-color: #161B22;
+padding: 10px;
+border-radius: 5px;
+}
+
+/:hover pseudo-class */
+ul li:hover;
+colour: #4F8CC9
+}
+
+/* :NTH-CHILD(N) PUSEUDO-CLASS */
+UL LI:NTH-CHILD(3)
+background-colour #21262D;
+}
+
+
+p:not ()
